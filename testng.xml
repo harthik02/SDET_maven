@@ -1,0 +1,8 @@
+
+<suite name="Suite">
+    <test name="DataProviderTest">
+        <classes>
+            <class name="com.testingwithmaven.DataProviderDemo"/>
+        </classes>
+    </test>
+</suite>
